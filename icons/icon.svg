@@ -1,0 +1,39 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="doorGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#357ABD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E5B8A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="handleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Door frame -->
+  <rect x="20" y="15" width="88" height="98" rx="8" ry="8" fill="#2C3E50" stroke="#1A252F" stroke-width="2"/>
+  
+  <!-- Door main body -->
+  <rect x="24" y="19" width="80" height="90" rx="6" ry="6" fill="url(#doorGradient)" stroke="#2E5B8A" stroke-width="1"/>
+  
+  <!-- Door panels -->
+  <rect x="28" y="23" width="72" height="35" rx="3" ry="3" fill="none" stroke="#1A4C73" stroke-width="1.5"/>
+  <rect x="28" y="63" width="72" height="35" rx="3" ry="3" fill="none" stroke="#1A4C73" stroke-width="1.5"/>
+  
+  <!-- Door handle -->
+  <circle cx="88" cy="64" r="6" fill="url(#handleGradient)" stroke="#CC8400" stroke-width="1"/>
+  <circle cx="88" cy="64" r="3" fill="#FFE55C"/>
+  
+  <!-- Magic sparkles -->
+  <g opacity="0.8">
+    <polygon points="40,35 42,39 46,37 42,41 40,45 38,41 34,37 38,39" fill="#FFFFFF" opacity="0.9"/>
+    <polygon points="75,45 76,47 78,46 76,48 75,50 74,48 72,46 74,47" fill="#FFFFFF" opacity="0.8"/>
+    <polygon points="50,75 51,77 53,76 51,78 50,80 49,78 47,76 49,77" fill="#FFFFFF" opacity="0.7"/>
+    <polygon points="85,30 86,32 88,31 86,33 85,35 84,33 82,31 84,32" fill="#FFFFFF" opacity="0.6"/>
+  </g>
+  
+  <!-- Portal effect in center -->
+  <ellipse cx="64" cy="64" rx="15" ry="20" fill="none" stroke="#00FFFF" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="64" cy="64" rx="10" ry="15" fill="none" stroke="#87CEEB" stroke-width="1" opacity="0.4"/>
+</svg>
